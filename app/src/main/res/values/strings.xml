@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Izhik-lab11</string>
+    <string name="persons">IT-персоны</string>
+    <string name="languages">Языки программирования</string>
+    <string name="companies">IT-компании</string>
+    <string name="devices">Устройства</string>
+</resources>
